@@ -1,6 +1,6 @@
 {
   "repo": "PVI-FTC/ftc-robot-framework",
-  "updatedAt": "2026-11-30T17:42:57Z",
+  "updatedAt": "2026-12-01T08:04:26Z",
   "defaultBranch": "feature/team-3-setup",
   "branches": {
     "feature/team-3-setup": {
@@ -107,8 +107,24 @@
     },
     "Pedro-3-Implementation": {
       "folder": "Pedro-3-Implementation",
-      "commit": "c8a045b",
+      "commit": "d187aaf",
       "recordings": [
+        {
+          "file": "auto-ClaudeCornerLockAutoBlue.json",
+          "label": "ClaudeCornerLockAutoBlue"
+        },
+        {
+          "file": "auto-ClaudeCornerLockAutoRed.json",
+          "label": "ClaudeCornerLockAutoRed"
+        },
+        {
+          "file": "auto-ClaudeHiveAutoBlue.json",
+          "label": "ClaudeHiveAutoBlue"
+        },
+        {
+          "file": "auto-ClaudeHiveAutoRed.json",
+          "label": "ClaudeHiveAutoRed"
+        },
         {
           "file": "auto-HiveAutoBlue.json",
           "label": "HiveAutoBlue"
