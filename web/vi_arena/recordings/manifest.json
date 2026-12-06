@@ -1,6 +1,6 @@
 {
   "repo": "PVI-FTC/ftc-robot-framework",
-  "updatedAt": "2026-12-06T09:37:40Z",
+  "updatedAt": "2026-12-06T18:23:40Z",
   "defaultBranch": "feature/team-3-setup",
   "branches": {
     "feature/team-3-setup": {
@@ -249,23 +249,11 @@
     },
     "TeamA_TeleOp_MQ2": {
       "folder": "TeamA_TeleOp_MQ2",
-      "commit": "e937bdf",
+      "commit": "2c73dc9",
       "recordings": [
-        {
-          "file": "auto-HiveAutoBlue.json",
-          "label": "HiveAutoBlue"
-        },
-        {
-          "file": "auto-HiveAutoRed.json",
-          "label": "HiveAutoRed"
-        },
         {
           "file": "auto-SimpleLeave.json",
           "label": "SimpleLeave"
-        },
-        {
-          "file": "auto-TeamAPedroPilotAutoOpMode.json",
-          "label": "TeamAPedroPilotAutoOpMode"
         }
       ]
     },
